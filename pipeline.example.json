@@ -1,0 +1,13 @@
+{
+  "_comment": "Read by the hooks in .claude/hooks/. Fill in after /bootstrap, once the scaffold's real commands exist. Leave lintCommand empty to skip the lint gate.",
+  "appDir": ".",
+  "lintCommand": "",
+  "testCommand": "",
+  "reviewerPaths": ["tests/", "docs/reviews/", "docs/tasks/BOARD.md"],
+
+  "_examples": {
+    "node": { "appDir": "app", "lintCommand": "npm run --silent lint", "testCommand": "npm run test:e2e", "reviewerPaths": ["app/tests/", "docs/reviews/", "docs/tasks/BOARD.md"] },
+    "laravel": { "appDir": ".", "lintCommand": "vendor\\bin\\pint --test", "testCommand": "php artisan test", "reviewerPaths": ["tests/", "docs/reviews/", "docs/tasks/BOARD.md"] },
+    "maven": { "appDir": ".", "lintCommand": "mvn -q checkstyle:check", "testCommand": "mvn -q test", "reviewerPaths": ["src/test/", "docs/reviews/", "docs/tasks/BOARD.md"] }
+  }
+}
